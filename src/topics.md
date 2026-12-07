@@ -20,7 +20,7 @@ Ryan can reorder, add, or delete topics anytime.
 - [x] Retaliation after returning from maternity leave
 - [x] Demoted or "restructured" after maternity leave: is it legal?
 - [x] Pregnancy discrimination in hiring: interview questions employers can't ask
-- [ ] Light duty and pregnancy: what your employer owes you
+- [x] Light duty and pregnancy: what your employer owes you
 - [ ] Pumping at work under the federal PUMP Act
 - [ ] Lactation rights for remote and hybrid workers
 - [ ] Fertility treatment, IVF, and your rights at work
