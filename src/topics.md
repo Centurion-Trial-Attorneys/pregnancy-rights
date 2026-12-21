@@ -22,7 +22,7 @@ Ryan can reorder, add, or delete topics anytime.
 - [x] Pregnancy discrimination in hiring: interview questions employers can't ask
 - [x] Light duty and pregnancy: what your employer owes you
 - [x] Pumping at work under the federal PUMP Act
-- [ ] Lactation rights for remote and hybrid workers
+- [x] Lactation rights for remote and hybrid workers
 - [ ] Fertility treatment, IVF, and your rights at work
 - [ ] Pregnancy harassment: comments, jokes, and pressure to quit
 - [ ] Dads and partners: bonding leave rights for non-birthing parents
