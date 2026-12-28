@@ -23,7 +23,7 @@ Ryan can reorder, add, or delete topics anytime.
 - [x] Light duty and pregnancy: what your employer owes you
 - [x] Pumping at work under the federal PUMP Act
 - [x] Lactation rights for remote and hybrid workers
-- [ ] Fertility treatment, IVF, and your rights at work
+- [x] Fertility treatment, IVF, and your rights at work
 - [ ] Pregnancy harassment: comments, jokes, and pressure to quit
 - [ ] Dads and partners: bonding leave rights for non-birthing parents
 - [ ] Health insurance during pregnancy leave
